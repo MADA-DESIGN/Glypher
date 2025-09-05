@@ -1,0 +1,34 @@
+LICENCE D’UTILISATION DU LOGICIEL "Glypher"
+
+Copyright © 2025 [BAUDIN--LECLERCQ Mathys / Glypher]
+
+1. Objet
+Le présent contrat de licence régit l’utilisation du logiciel "Glypher" (ci-après « le Logiciel »).
+
+2. Droits concédés
+L’utilisateur obtient un droit personnel, non exclusif et non transférable d’utiliser le Logiciel
+uniquement à des fins personnelles ou professionnelles internes.
+
+3. Restrictions
+- Il est strictement interdit de copier, modifier, décompiler, désassembler ou tenter d’accéder
+au code source du Logiciel.
+- Toute distribution, vente, location, prêt ou mise à disposition du Logiciel, sans l’accord écrit
+préalable du titulaire des droits, est interdite.
+- Il est interdit de supprimer ou modifier les mentions de copyright.
+
+4. Propriété intellectuelle
+Le Logiciel, y compris son code, son design, ses logos et sa documentation, reste la propriété
+exclusive de l’auteur.
+
+5. Durée
+Cette licence est concédée pour une durée illimitée, sauf en cas de violation des termes
+précités, auquel cas elle sera immédiatement résiliée.
+
+6. Responsabilité
+Le Logiciel est fourni "tel quel", sans garantie explicite ou implicite. L’auteur ne pourra être
+tenu responsable des dommages résultant de son utilisation.
+
+---
+
+Toute utilisation non conforme à la présente licence expose l’utilisateur à des poursuites
+civiles et pénales conformément aux lois en vigueur.

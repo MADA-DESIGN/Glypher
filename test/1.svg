@@ -1,0 +1,17 @@
+<svg width="300" height="100" viewBox="0 0 300 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path id="mypath"
+        d="M10 80 C 40 10, 65 10, 95 80 S 150 150, 180 80"
+        stroke="red"
+        stroke-width="1"
+        fill="rgba(255,0,0,0.596)" />
+</svg>
+
+<script src="../gsap.min.js"></script>
+<script>
+  gsap.to("#mypath", {
+    duration: 2,
+    attr: { d: "M10 20 C 40 90, 65 90, 95 20 S 150 -50, 180 20" },
+    repeat: -1,
+    yoyo: true
+  });
+</script>
