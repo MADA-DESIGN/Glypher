@@ -1,0 +1,28 @@
+# Indique que c'est le fichier principal
+root = true
+
+# Règles générales pour tous les fichiers
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# Pour les fichiers Markdown : garder les espaces à la fin
+[*.md]
+trim_trailing_whitespace = false
+
+# Pour les fichiers JSON, YAML, TOML : 2 espaces
+[*.{json,yml,yaml,toml}]
+indent_size = 2
+
+# Pour les fichiers Rust (côté Tauri backend)
+[*.rs]
+indent_size = 4
+
+# Pour les fichiers TypeScript / React / Vite
+[*.{ts,tsx,js,jsx,html,css,scss}]
+indent_size = 2
+max_line_length = 80
